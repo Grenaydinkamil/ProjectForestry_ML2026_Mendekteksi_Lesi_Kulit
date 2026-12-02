@@ -364,7 +364,7 @@ Aplikasi ini adalah **alat bantu belajar**, bukan alat diagnosis.
 | Anggota | Tugas |
 |---|---|
 | Arken Yusufa Ibrahim (J0404241166) | Dataset, EDA, preprocessing, split data, rekayasa fitur (Notebook 01-03) |
-| Ghazali Habibie A (J0404241145) | Model klasik (SVM/RF), CNN, MobileNetV2, evaluasi dan perbandingan (Notebook 04-07) |
+| Ghazali Habibie A (J0404241145) | Model klasik (SVM/RF), CNN, MobileNetV2,aplikasi Streamlit, deploy, evaluasi dan perbandingan (Notebook 04-07) |
 | Nabil Zulfan Nurtsani (J0404241052) | Uji eksternal PAD-UFES-20, aplikasi Streamlit, deploy, PPT, video demo (Notebook 08, `app/`) |
 
 ---
